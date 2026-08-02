@@ -1,0 +1,150 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    background:#ffffff;
+
+    font-family:Arial, Helvetica, sans-serif;
+
+}
+
+body{
+
+    background:#ffffff;
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    padding:20px;
+}
+
+h1{
+
+    text-align:center;
+
+    font-size:50px;
+
+    margin-bottom:30px;
+
+    color:#222;
+
+}
+
+.table-container{
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.periodic-table{
+
+    border-collapse: separate;
+
+    border-spacing:6px;
+
+}
+
+.periodic-table td{
+    width: 60px;
+    height: 60px;
+    border: 1px solid #ccc;
+    text-align: center;
+    vertical-align: middle;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.periodic-table td{
+    width:70px;
+    height:75px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    text-align:center;
+    vertical-align:middle;
+    font-family:Arial, sans-serif;
+    position:relative;
+    transition:0.3s;
+}
+
+.alkali{
+    background:#e74c3c;
+    color:white;
+}
+
+.alkaline{
+    background:#f39c12;
+    color:white;
+}
+
+.nonmetal{
+
+    background:#8BC34A;
+
+}
+
+.noble{
+
+    background:#F8BBD0;
+
+}
+
+.post-transition{
+    background:#d8b4fe;
+}
+
+.transition{
+    background:#BFD7EA;
+}
+
+.metalloid{
+    background:#F4D03F;
+}
+
+.halogen{
+    background:#9CCC65;
+}   
+
+.lanthanide{
+    background:#64B5F6;
+    color:white;
+}
+
+.actinide{
+    background:#F48FB1;
+    color:white;
+}
+
+.atomic-number{
+    position:absolute;
+    top:4px;
+    left:5px;
+    font-size:10px;
+    font-weight:bold;
+}
+
+.symbol{
+    font-size:24px;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+.element-name{
+    font-size:9px;
+}
+
+.atomic-mass{
+    font-size:9px;
+    margin-top:2px;
+}
+
+.periodic-table td:hover{
+    transform: scale(1.08);
+    box-shadow: 0 0 15px rgba(0,0,0,.3);
+    cursor: pointer;
+    z-index: 10;
+}
